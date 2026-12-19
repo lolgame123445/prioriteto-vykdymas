@@ -31,3 +31,19 @@ int main()
     return 0;
 }
 
+void proceso_vykdymai(program zaidimai[])
+{
+    int laikas=0;
+    int eile[3];
+    int j=0;
+    for(int i=0;i<4;i++)
+    {
+        if (zaidimai[i].idkey==key)
+        {
+
+        }
+
+    }
+
+}
+
